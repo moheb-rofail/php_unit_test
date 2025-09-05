@@ -1,0 +1,1 @@
+{"version":2,"defects":{"ShoppingCartTest::test_add_item":7,"ShoppingCartTest::test_remove_item":7,"ShoppingCartTest::test_calculate_total_price":7,"FactorialTest::testFactorial":7},"times":{"ShoppingCartTest::test_add_item":0,"ShoppingCartTest::test_remove_item":0.001,"ShoppingCartTest::test_calculate_total_price":0,"FactorialTest::testFactorial":0}}
